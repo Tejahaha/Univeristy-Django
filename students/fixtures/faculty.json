@@ -1,0 +1,21 @@
+[
+  {
+    "model": "students.faculty",
+    "pk": 3,
+    "fields": {
+      "name": "Dr. Smith",
+      "email": "smith@uni.edu",
+      "department":"CSE"
+    }
+  },
+  {
+    "model": "students.faculty",
+    "pk": 4,
+    "fields": {
+      "name": "Dr. Johnson",
+      "email": "johnson@uni.edu",
+            "department":"CSIT"
+
+    }
+  }
+]

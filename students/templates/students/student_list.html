@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block title %}Students{% endblock %}
+
+{% block content %}
+<h1>Student List</h1>
+
+<ul>
+    {% for student in students %}
+        <li>
+            <strong>
+                <a href="{% url 'students:detail' student.pk %}">
+                    {{ student.name }}
+                </a>
+            </strong>
+            — {{ student.id_number }} — {{ student.branch }}
+
+            <ul>
+                {% for course in student.courses.all %}
+                    <li>{{ course.code }} ({{ course.title }})</li>
+                {% empty %}
+                    <li>No courses enrolled</li>
+                {% endfor %}
+            </ul>
+        </li>
+    {% empty %}
+        <li>No students found</li>
+    {% endfor %}
+</ul>
+{% endblock %}

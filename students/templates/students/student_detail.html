@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block title %}{{ student.name }}{% endblock %}
+
+{% block content %}
+<h2>{{ student.name }}</h2>
+
+<p><strong>ID:</strong> {{ student.id_number }}</p>
+<p><strong>Email:</strong> {{ student.email }}</p>
+<p><strong>Year:</strong> {{ student.year }}</p>
+<p><strong>Branch:</strong> {{ student.branch }}</p>
+
+<h3>Enrolled Courses</h3>
+
+<ul>
+    {% for enrollment in enrollments %}
+        <li>
+            {{ enrollment.course.code }} — {{ enrollment.course.title }}
+            {% if enrollment.grade %}
+                (Grade: {{ enrollment.grade }})
+            {% endif %}
+        </li>
+    {% empty %}
+        <li>No courses enrolled</li>
+    {% endfor %}
+</ul>
+
+<a href="{% url 'students:list' %}">← Back to list</a>
+{% endblock %}

@@ -1,0 +1,112 @@
+[
+  {
+    "model": "students.student",
+    "pk": 1,
+    "fields": {
+      "name": "Alice",
+      "email": "alice@uni.edu",
+      "id_number": "S001",
+      "year": 2,
+      "branch": "CSE"
+    }
+  },
+  {
+    "model": "students.student",
+    "pk": 2,
+    "fields": {
+      "name": "Bob",
+      "email": "bob@uni.edu",
+      "id_number": "S002",
+      "year": 3,
+      "branch": "ECE"
+    }
+  },
+  {
+    "model": "students.student",
+    "pk": 3,
+    "fields": {
+      "name": "Charlie",
+      "email": "charlie@uni.edu",
+      "id_number": "S003",
+      "year": 1,
+      "branch": "ME"
+    }
+  },
+  {
+    "model": "students.student",
+    "pk": 4,
+    "fields": {
+      "name": "Diana",
+      "email": "diana@uni.edu",
+      "id_number": "S004",
+      "year": 4,
+      "branch": "CSE"
+    }
+  },
+  {
+    "model": "students.student",
+    "pk": 5,
+    "fields": {
+      "name": "Ethan",
+      "email": "ethan@uni.edu",
+      "id_number": "S005",
+      "year": 3,
+      "branch": "EEE"
+    }
+  },
+  {
+    "model": "students.student",
+    "pk": 6,
+    "fields": {
+      "name": "Fiona",
+      "email": "fiona@uni.edu",
+      "id_number": "S006",
+      "year": 2,
+      "branch": "IT"
+    }
+  },
+  {
+    "model": "students.student",
+    "pk": 7,
+    "fields": {
+      "name": "George",
+      "email": "george@uni.edu",
+      "id_number": "S007",
+      "year": 4,
+      "branch": "CIVIL"
+    }
+  },
+  {
+    "model": "students.student",
+    "pk": 8,
+    "fields": {
+      "name": "Hannah",
+      "email": "hannah@uni.edu",
+      "id_number": "S008",
+      "year": 1,
+      "branch": "BIO"
+    }
+  },
+  {
+    "model": "students.student",
+    "pk": 9,
+    "fields": {
+      "name": "Ian",
+      "email": "ian@uni.edu",
+      "id_number": "S009",
+      "year": 2,
+      "branch": "CSE"
+    }
+  },
+  {
+    "model": "students.student",
+    "pk": 10,
+    "fields": {
+      "name": "Julia",
+      "email": "julia@uni.edu",
+      "id_number": "S010",
+      "year": 3,
+      "branch": "ECE"
+    }
+  }
+]

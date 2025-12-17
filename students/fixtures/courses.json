@@ -1,0 +1,72 @@
+[
+  {
+    "model": "students.course",
+    "pk": 4,
+    "fields": {
+      "title": "Computer Networks",
+      "code": "CSE230",
+      "credits": 3,
+      "faculty_id": 2
+    }
+  },
+  {
+    "model": "students.course",
+    "pk": 5,
+    "fields": {
+      "title": "Software Engineering",
+      "code": "CSE260",
+      "credits": 3,
+      "faculty_id": 4
+    }
+  },
+  {
+    "model": "students.course",
+    "pk": 6,
+    "fields": {
+      "title": "Machine Learning",
+      "code": "CSE340",
+      "credits": 3,
+      "faculty_id": 4
+    }
+  },
+  {
+    "model": "students.course",
+    "pk": 7,
+    "fields": {
+      "title": "Discrete Mathematics",
+      "code": "MTH120",
+      "credits": 4,
+      "faculty_id": 3
+    }
+  },
+  {
+    "model": "students.course",
+    "pk": 8,
+    "fields": {
+      "title": "Linear Algebra",
+      "code": "MTH150",
+      "credits": 4,
+      "faculty_id": 3
+    }
+  },
+  {
+    "model": "students.course",
+    "pk": 9,
+    "fields": {
+      "title": "Digital Signal Processing",
+      "code": "ECE305",
+      "credits": 3,
+      "faculty_id": 2
+    }
+  },
+  {
+    "model": "students.course",
+    "pk": 10,
+    "fields": {
+      "title": "Embedded Systems",
+      "code": "ECE320",
+      "credits": 3,
+      "faculty_id": 2
+    }
+  }
+]
