@@ -1,6 +1,6 @@
-from django.shortcuts import render, get_object_or_404
+from django.shortcuts import render, get_object_or_404,redirect
 from .models import Student, Enrollment
-
+from .forms import StudentForm
 
 def student_list(request):
     students = Student.objects.all()
@@ -20,3 +20,20 @@ def student_detail(request, pk):
         'student': student,
         'enrollments': enrollments
     })
+
+
+
+def student_create(request):
+    if request.method == 'POST':
+        form = StudentForm(request.POST)
+
+        if form.is_valid():
+            form.save()
+            return redirect('students:list')
+    else:
+        form = StudentForm()
+
+    return render(request, 'students/student_form.html', {
+        'form': form
+    })
+
