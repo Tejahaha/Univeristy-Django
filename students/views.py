@@ -37,3 +37,19 @@ def student_create(request):
         'form': form
     })
 
+def student_update(request, pk):
+    student = get_object_or_404(Student, pk=pk)
+
+    if request.method == 'POST':
+        form = StudentForm(request.POST, instance=student)
+
+        if form.is_valid():
+            form.save()
+            return redirect('students:detail', pk=student.pk)
+    else:
+        form = StudentForm(instance=student)
+
+    return render(request, 'students/student_form.html', {
+        'form': form,
+        'student': student
+    })

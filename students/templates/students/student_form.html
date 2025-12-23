@@ -1,13 +1,33 @@
 {% extends "base.html" %}
+{% block title %}Add Student{% endblock %}
 
 {% block content %}
-<h2>Add Student</h2>
+<section
+    class="max-w-2xl mx-auto bg-white rounded-3xl shadow-2xl
+           p-10 animate-fade-in">
 
-<form method="post">
-    {% csrf_token %}
+    <h2 class="text-3xl font-semibold text-slate-900 mb-2">
+        Add Student
+    </h2>
+    <p class="text-sm text-slate-500 mb-8">
+        Enter student details and save them to the system.
+    </p>
 
-    {{ form.as_p }}
+    <form method="post" class="space-y-6">
+        {% csrf_token %}
 
-    <button type="submit">Save</button>
-</form>
+        {{ form.as_p }}
+
+        <div class="pt-4">
+            <button
+                type="submit"
+                class="w-full bg-blue-600 text-white py-3 rounded-xl
+                       font-semibold tracking-wide
+                       hover:bg-blue-700 active:scale-[0.98]
+                       transition-all duration-200 shadow-md">
+                Save Student
+            </button>
+        </div>
+    </form>
+</section>
 {% endblock %}

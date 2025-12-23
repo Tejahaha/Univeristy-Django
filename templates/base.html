@@ -6,26 +6,58 @@
     <title>{% block title %}University System{% endblock %}</title>
 
     {% load static %}
-    <link rel="stylesheet" href="{% static 'css/main.css' %}">
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563eb',
+                        dark: '#0f172a'
+                    }
+                }
+            }
+        }
+    </script>
+
+<style>
+@keyframes fade-in {
+    from { opacity: 0; transform: translateY(8px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-in {
+    animation: fade-in 0.4s ease-out;
+}
+</style>
+
 </head>
+<body class="bg-slate-100 text-slate-800 min-h-screen flex flex-col">
 
-<body>
-
-<header>
-        <nav>
-            <a href="{% url 'students:list' %}">Students</a>
-            <a href="{% url 'students:create' %}">Add Student</a>
-        </nav>
+<header class="bg-slate-900 text-white shadow-lg">
+    <nav class="w-full px-10 py-4 flex gap-10">
+        <a href="{% url 'students:list' %}"
+           class="font-medium hover:text-blue-400 transition-colors">
+            Students
+        </a>
+        <a href="{% url 'students:create' %}"
+           class="font-medium hover:text-blue-400 transition-colors">
+            Add Student
+        </a>
+    </nav>
 </header>
 
-<main>
-    {% block content %}
-    {% endblock %}
+<main class="flex-1 w-full px-12 py-12">
+    {% block content %}{% endblock %}
 </main>
 
-<footer>
-    <p>&copy; University Management System</p>
+<footer class="text-center text-sm text-slate-500 py-6">
+    © University Management System
 </footer>
 
 </body>
+
 </html>
